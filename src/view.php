@@ -19,6 +19,18 @@
             </ul>
         </nav>
     </header>
+
+    <main class="w-full flex flex-col min-h-[650px] px-6 pb-6">
+        <div class="flex flex-1 gap-6">
+            
+        <div class="bg-[#2C2C32] rounded-xl w-1/3 h-full min-h-[650px]"></div>
+
+        <div class="flex flex-col w-2/3 gap-6">
+            <div class="bg-[#2C2C32] rounded-xl h-1/2"></div>
+            <div class="bg-[#2C2C32] rounded-xl h-1/2"></div>
+        </div>
+        </div>
+    </main>
     
 </body>
 
