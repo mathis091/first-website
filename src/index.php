@@ -13,6 +13,7 @@
             <ul class="flex items-center gap-8">
                 <li class="hover:text-gray-400"><a href="view.php?user=">Mathis</a></li>
                 <li class="hover:text-gray-400"><a href="view.php?">Kilian</a></li>
+                <li class="hover:text-gray-400"><a href="edit.php"><i data-lucide="pen-line" class="w-4 h-5"></i></a></li>
             </ul>
         </nav>
     </header>
