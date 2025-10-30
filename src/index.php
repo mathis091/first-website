@@ -8,10 +8,10 @@
 </head>
 <body>
     <header>
-        <nav class="align-content: center;">
-            <ul>
-                <li><a href="view.php?user=">Mathis</a></li>
-                <li><a href="view.php?">Kilian</a></li>
+        <nav class="h-16 bg-gray-100">
+            <ul class="flex justify-center space-x-4">
+                <li class="mt-5"><a href="view.php?user=">Mathis</a></li>
+                <li class="mt-5"><a href="view.php?">Kilian</a></li>
             </ul>
         </nav>
     </header>
