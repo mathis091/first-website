@@ -30,7 +30,7 @@
                     <img src="https://companieslogo.com/img/orig/epitech-eu-28fcad28.png?t=1720244494" alt="Placeholder" class="w-40 h-32 rounded-lg object-cover">
                     <div class="text-left">
                         <h3 class="text-2xl font-bold mb-2">YOUR FIRST FULLSTACK WEBSITE_</h3>
-                        <p class="text-gray-400">Projet final de notre piscine web, qui a pour but de résumer nos compétences et de les valider. Notre objectif est de faire un portfolio full-stack et d'utiliser les langages que nous avons appris.</p>
+                        <p class="text-gray-400">Projet final de notre piscine web, qui a pour but de résumer nos compétences et de les valider.<br>Notre objectif est de faire un portfolio full-stack et d'utiliser les langages que nous avons appris.</p>
                     </div>
                 </div>
             </div>
