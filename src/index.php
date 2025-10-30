@@ -24,7 +24,7 @@
         <h1 class="text-5xl font-extrabold">Bienvenue</h1>
         <h2 class="text-5xl mt-7 font-extrabold">sur notre Porfolio Partagé</h2>
         <div class="mt-6">
-            <span class="inline-block px-7 py-2 border border-gray-500 rounded-full text-sm">Projet final de présentation de nos compétences</span>
+            <span class="inline-block px-7 py-2 border border-gray-500 rounded-full text-ml">Projet final de présentation de nos compétences</span>
         </div>
 
         <div class="mt-12 flex justify-center">
@@ -38,8 +38,6 @@
                 </div>
             </div>
         </div>
-
-
     </main>
 
     <footer class="flex justify-center py-8">
