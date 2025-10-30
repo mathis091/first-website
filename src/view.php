@@ -32,10 +32,10 @@
         </div>
     </main>
     
-</body>
 
     <footer class="flex justify-center py-8">
         <i data-lucide="sparkles" class="w-8 h-5"></i>
         <p>Projet réalisé par <span class="font-extrabold">MONNIN Mathis</span> et <span class="font-extrabold">PUCHE Kilian.</span></p>
     </footer>
+</body>
 </html>
