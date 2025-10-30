@@ -27,7 +27,7 @@
         </div>
 
         <div class="mt-12 px-8 flex gap-6 justify-center flex-wrap">
-            <div class="flex flex-col gap-6">
+            <div class="grid grid-cols-2 gap-6">
 <!--Contact-->
                 <div class="bg-[#2C2C32] border border-[#525252] rounded-lg p-8 max-w-2xl">
                     <div class="flex items-center gap-6">
@@ -37,6 +37,31 @@
                             <input type="email" name="email" placeholder="Email" class="w-full bg-[#1D1E23] border border-[#525252] rounded-lg px-4 py-2 text-white placeholder-gray-500"></input>
                             <input type="phone" name="tel" placeholder="Téléphone" class="w-full bg-[#1D1E23] border border-[#525252] rounded-lg mt-2 px-4 py-2 text-white placeholder-gray-500"></input>
                             <button class="mt-4 px-6 py-2 bg-white text-black rounded-lg font-semibold hover:bg-gray-200 transition ml-auto block">Edit</button>
+                        </div>
+                    </div>
+                </div>
+
+<!--Edit Image-->
+                <div class="bg-[#2C2C32] border border-[#525252] rounded-lg p-8 max-w-2xl">
+                    <div class="flex items-center gap-6">
+                        <i data-lucide="image-down" class="w-40 h-32 rounded-lg object-cover"></i>
+                        <div class="text-left flex-1">
+                            <h3 class="text-2xl font-bold mb-2">Photo</h3>
+                            <input type="text" name="url" placeholder="Url de l'image" class="w-full bg-[#1D1E23] border border-[#525252] rounded-lg mt-2 px-4 py-2 text-white placeholder-gray-500"></input>
+                            <button class="mt-4 px-6 py-2 bg-white text-black rounded-lg font-semibold hover:bg-gray-200 transition ml-auto block">Configurer</button>
+                        </div>
+                    </div>
+                </div>
+
+<!--Ajouter Skill-->
+                <div class="bg-[#2C2C32] border border-[#525252] rounded-lg p-8 max-w-2xl">
+                    <div class="flex items-center gap-6">
+                        <i data-lucide="plus" class="w-40 h-32 rounded-lg object-cover"></i>
+                        <div class="text-left">
+                            <h3 class="text-2xl font-bold mb-2">Ajouter Skill</h3>
+                            <input type="text" name="techno" placeholder="Langage/Technologie" class="w-full bg-[#1D1E23] border border-[#525252] rounded-lg px-4 py-2 text-white placeholder-gray-500"></input>
+                            <input type="text" name="desc" placeholder="Description/Projet" class="w-full bg-[#1D1E23] border border-[#525252] rounded-lg mt-2 px-4 py-2 text-white placeholder-gray-500"></input>
+                            <button class="mt-4 px-6 py-2 bg-white text-black rounded-lg font-semibold hover:bg-gray-200 transition ml-auto block">Ajouter</button>
                         </div>
                     </div>
                 </div>
