@@ -26,7 +26,7 @@
         </div>
 
         <div class="mt-12 flex justify-center">
-            <div class="bg-[#2C2C32] border border-[#525252] rounded-lg p-8 max-w-2xl">
+            <div class="bg-[#2C2C32] border border-[#525252] rounded-lg p-8 max-w-2xl transition duration-500 hover:scale-105">
                 <div class="flex items-center gap-6">
                     <img src="https://companieslogo.com/img/orig/epitech-eu-28fcad28.png?t=1720244494" alt="Placeholder" class="w-40 h-32 rounded-lg object-cover">
                     <div class="text-left">
