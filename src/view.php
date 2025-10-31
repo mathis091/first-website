@@ -77,9 +77,9 @@
             <hr class="border-[#525252] mb-6 mt-6">
                         
             <!-- skill -->
-            <h1 class="text-2xl font-bold text-center mb-4">
+            <h2 class="text-xl font-bold text-center mb-4">
                 SKILLS
-            </h1>
+            </h2>
 
             <div class="flex flex-col gap-1 items-center">
                 <p><strong>- Développement Web:</strong> Intermédiaire</p>
