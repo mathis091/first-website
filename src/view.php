@@ -23,7 +23,71 @@
     <main class="w-full flex flex-col min-h-[650px] px-6 pb-6">
         <div class="flex flex-1 gap-6">
             
-        <div class="bg-[#2C2C32] rounded-xl w-1/3 h-full min-h-[650px]"></div>
+        <!-- profil colonne gauche -->
+        <div class="bg-[#2C2C32] rounded-xl w-1/3 h-full min-h-[650px] p-8">
+            
+            <!-- pdp -->
+            <div class="flex justify-center mb-6">
+                <img 
+                    src="https://i.pravatar.cc/300?img=12" 
+                    alt="Photo de profil"
+                    class="w-40 h-40 rounded-full border-4 border-[#525252]"
+                >
+            </div>
+            
+            <!-- nomprenom -->
+            <h1 class="text-3xl font-bold text-center mb-2">
+                Mathis MONNIN
+            </h1>
+            
+            <!-- desc -->
+            <p class="text-center text-gray-400 mb-6">
+                Étudiant Développeur Web
+            </p>
+            
+            <hr class="border-[#525252] mb-6">
+            
+            <!-- Informations de contact -->
+            <div class="space-y-4">
+                
+                <!-- mail -->
+                <div class="flex items-center justify-center gap-3">
+                    <i data-lucide="mail" class="w-5 h-5 text-gray-400"></i>
+                    <a 
+                        href="mailto:mathis.monnin@epitech.eu"
+                        class="text-blue-400 hover:text-blue-300 transition break-all"
+                    >
+                        mathis.monnin@epitech.eu
+                    </a>
+                </div>
+                
+                <!-- tel -->
+                <div class="flex items-center justify-center gap-3">
+                    <i data-lucide="phone" class="w-5 h-5 text-gray-400"></i>
+                    <a 
+                        href="#"
+                        class="hover:text-gray-300 transition"
+                    >
+                        06 12 34 56 78
+                    </a>
+                </div>
+
+            </div>
+
+            <hr class="border-[#525252] mb-6 mt-6">
+                        
+            <!-- skill -->
+            <h1 class="text-2xl font-bold text-center mb-4">
+                Skills
+            </h1>
+
+            <div class="flex flex-col gap-1 items-center">
+                <p><strong>- Développement Web:</strong> Intermédiaire</p>
+                <p><strong>- JavaScript:</strong> Débutant</p>
+                <p><strong>- Python:</strong> Avancé</p>
+                <p><strong>- PHP:</strong> Intermédiaire</p>
+            </div>
+        </div>
 
         <div class="flex flex-col w-2/3 gap-6">
             <div class="bg-[#2C2C32] rounded-xl h-1/2"></div>

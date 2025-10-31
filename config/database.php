@@ -16,7 +16,7 @@
 define('DB_HOST', 'localhost');
 define('DB_NAME', 'portfolio_db');
 define('DB_USER', 'portfolio_user');
-define('DB_PASS', 'Portfolio2024!');
+define('DB_PASS', 'portofolio');
 define('DB_CHARSET', 'utf8mb4');
 
 try {
