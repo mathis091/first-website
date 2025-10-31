@@ -78,7 +78,7 @@
                         
             <!-- skill -->
             <h1 class="text-2xl font-bold text-center mb-4">
-                Skills
+                SKILLS
             </h1>
 
             <div class="flex flex-col gap-1 items-center">
