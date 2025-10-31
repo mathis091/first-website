@@ -89,9 +89,17 @@
             </div>
         </div>
 
+        <!-- colonne droite -->
         <div class="flex flex-col w-2/3 gap-6">
-            <div class="bg-[#2C2C32] rounded-xl h-1/2"></div>
-            <div class="bg-[#2C2C32] rounded-xl h-1/2"></div>
+            <!-- bloc haut droite -->
+            <div class="bg-[#2C2C32] rounded-xl h-1/2">
+                <h2 class="p-3 font-bold tracking-wide">EDUCATION</h2>
+            </div>
+
+            <!-- bloc bas droite -->
+            <div class="bg-[#2C2C32] rounded-xl h-1/2">
+                <h2 class="p-3 font-bold tracking-wide">EXPERIENCES</h2>
+            </div>
         </div>
         </div>
     </main>
