@@ -38,4 +38,7 @@
         <p>Projet réalisé par <span class="font-extrabold">MONNIN Mathis</span> et <span class="font-extrabold">PUCHE Kilian.</span></p>
     </footer>
 </body>
+  <script>
+    lucide.createIcons();
+  </script>
 </html>
