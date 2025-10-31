@@ -15,7 +15,7 @@
                 <li class="hover:text-gray-400"><a href="view.php?user=">Mathis</a></li>
                 <li class="hover:text-gray-400"><a href="view.php?">Kilian</a></li>
                 <!--si t'aime bien on le met-->
-                <!--<li class="hover:text-gray-400"><a href="edit.php"><i data-lucide="pen-line" class="w-4 h-5"></i></a></li>-->
+                <li class="hover:text-gray-400"><a href="edit.php"><i data-lucide="pen-line" class="w-4 h-5"></i></a></li>
             </ul>
         </nav>
     </header>
