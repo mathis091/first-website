@@ -29,7 +29,7 @@
             <!-- pdp -->
             <div class="flex justify-center mb-6">
                 <img 
-                    src="https://i.pravatar.cc/300?img=12" 
+                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Mia_Khalifa_in_2016.jpg/330px-Mia_Khalifa_in_2016.jpg" 
                     alt="Photo de profil"
                     class="w-40 h-40 rounded-full border-4 border-[#525252]"
                 >
