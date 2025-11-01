@@ -3,14 +3,16 @@ require_once '../config/database.php';
 
 require_once '../functions/user.php';
 require_once '../functions/skill.php';
+require_once '../functions/education.php';
 
 $user_id = $_GET["user"] ?? 1;
 
 $user = get_user_by_id($pdo, $user_id);
 $skills = get_user_skill($pdo, $user_id);
+$educations = get_user_education($pdo, $user_id);
 
 function formate_date($date) {
-    if (!$date) return "Maintenant";
+    if (!$date) return "Présent";
     $d = new DateTime($date);
     return $d->format('Y');
 }
@@ -115,22 +117,12 @@ function formate_date($date) {
             <div class="bg-[#2C2C32] rounded-xl h-1/2">
                 <h2 class="p-3 text-xl font-bold tracking-wide">EDUCATION</h2>
                 <div class="flex flex-col">
+                    <?php foreach ($educations as $education): ?>
                     <div class="flex p-3 gap-4">
-                        <div class="w-1/6">[2021-2023]</div>
-                        <div class="w-5/6">Epitech Montpellier - Développeur Web: études de développement web en cours et c'est tres bien et tres cool</div>
+                        <div class="w-1/6">[<?php echo formate_date($education["startdate"]);?> - <?php echo formate_date($education["enddate"]);?>]</div>
+                        <div class="w-5/6"><?php echo htmlspecialchars($education["name"]);?> - <?php echo htmlspecialchars($education["description"]);?></div>
                     </div>
-                    <div class="flex p-3 gap-4">
-                        <div class="w-1/6">[2023 - Présent]</div>
-                        <div class="w-5/6">Epitech Montpellier - Développeur Web</div>
-                    </div>
-                    <div class="flex p-3 gap-4">
-                        <div class="w-1/6">[2021 - 2023]</div>
-                        <div class="w-5/6">DUT Informatique - IUT de Montpellier</div>
-                    </div>
-                    <div class="flex p-3 gap-4">
-                        <div class="w-1/6">[2018 - 2021]</div>
-                        <div class="w-5/6">Baccalauréat Scientifique - Lycée Joffre</div>
-                    </div>
+                    <?php endforeach; ?>
                 </div>
             </div>
 

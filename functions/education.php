@@ -5,9 +5,9 @@ function get_user_education($pdo, $user_id) {
         FROM educations 
         WHERE user_id = ?
         ORDER BY
-            end_date IS NULL DESC,
-            end_date DESC,
-            start_date DESC
+            enddate IS NULL DESC,
+            enddate DESC,
+            startdate DESC
     ");
     $stmt->execute([$user_id]);
     return $stmt->fetchAll();
