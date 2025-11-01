@@ -17,7 +17,7 @@ INSERT INTO experiences (user_id, name, description, startdate, enddate) VALUES
 
 INSERT INTO educations (user_id, name, description, startdate, enddate) VALUES
 (1, 'Baccalauréat Professionnel', 'Baccalauréat Professionel Systèmes Numériques a sète - Mention très bien', '2024-09-01', '2025-07-01'),
-(1, 'Epitech Montpellier', 'Bachelor Développement Web, actuellement étudiant', '2021-09-01', null);
+(1, 'Epitech Montpellier', 'Bachelor Développement Web, actuellement étudiant', '2025-09-15', null);
 
 INSERT INTO skills (user_id, name, level) VALUES
 (1, 'HTML/CSS', 'Intermédiaire'),
