@@ -2,10 +2,12 @@
 require_once '../config/database.php';
 
 require_once '../functions/user.php';
+require_once '../functions/skill.php';
 
 $user_id = $_GET["user"] ?? 1;
 
 $user = get_user_by_id($pdo, $user_id);
+$skills = get_user_skill($pdo, $user_id);
 ?>
 
 <!DOCTYPE html>
@@ -39,7 +41,7 @@ $user = get_user_by_id($pdo, $user_id);
             <!-- pdp -->
             <div class="flex justify-center mb-6">
                 <img 
-                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Mia_Khalifa_in_2016.jpg/330px-Mia_Khalifa_in_2016.jpg" 
+                    src="<?php echo htmlspecialchars($user["picture"]) ?>" 
                     alt="Photo de profil"
                     class="w-40 h-40 rounded-full border-4 border-[#525252]"
                 >
@@ -64,10 +66,10 @@ $user = get_user_by_id($pdo, $user_id);
                 <div class="flex items-center justify-center gap-3">
                     <i data-lucide="mail" class="w-5 h-5 text-gray-400"></i>
                     <a 
-                        href="mailto:mathis.monnin@epitech.eu"
+                        href="mailto:<?php echo htmlspecialchars($user["email"]) ?>"
                         class="text-blue-400 hover:text-blue-300 transition break-all"
                     >
-                        mathis.monnin@epitech.eu
+                        <?php echo htmlspecialchars($user["email"]) ?>
                     </a>
                 </div>
                 
@@ -78,7 +80,7 @@ $user = get_user_by_id($pdo, $user_id);
                         href="#"
                         class="hover:text-gray-300 transition"
                     >
-                        06 12 34 56 78
+                        <?php echo htmlspecialchars($user["phone"]) ?>
                     </a>
                 </div>
 
@@ -92,10 +94,12 @@ $user = get_user_by_id($pdo, $user_id);
             </h2>
 
             <div class="flex flex-col gap-1 items-center">
-                <p><strong>- Développement Web:</strong> Intermédiaire</p>
-                <p><strong>- JavaScript:</strong> Débutant</p>
-                <p><strong>- Python:</strong> Avancé</p>
-                <p><strong>- PHP:</strong> Intermédiaire</p>
+                <?php foreach ($skills as $skill): ?>
+                    <p>
+                        <strong>- <?php echo htmlspecialchars($skill["name"]) ?>: </strong>
+                        <?php echo htmlspecialchars($skill["level"]) ?>
+                    </p>
+                <?php endforeach; ?>
             </div>
         </div>
 
@@ -105,7 +109,7 @@ $user = get_user_by_id($pdo, $user_id);
             <div class="bg-[#2C2C32] rounded-xl h-1/2">
                 <h2 class="p-3 text-xl font-bold tracking-wide">EDUCATION</h2>
                 <div class="flex flex-col">
-                                        <div class="flex p-3 gap-4">
+                    <div class="flex p-3 gap-4">
                         <div class="w-1/6">[2021-2023]</div>
                         <div class="w-5/6">Epitech Montpellier - Développeur Web: études de développement web en cours et c'est tres bien et tres cool</div>
                     </div>
