@@ -95,15 +95,46 @@
             <div class="bg-[#2C2C32] rounded-xl h-1/2">
                 <h2 class="p-3 text-xl font-bold tracking-wide">EDUCATION</h2>
                 <div class="flex flex-col">
-                    <p class="p-3">2023 - Présent: Epitech Montpellier - Développeur Web</p>
-                    <p class="p-3">2021 - 2023: DUT Informatique - IUT de Montpellier</p>
-                    <p class="p-3">2018 - 2021: Baccalauréat Scientifique - Lycée Joffre</p>
+                                        <div class="flex p-3 gap-4">
+                        <div class="w-1/6">[2021-2023]</div>
+                        <div class="w-5/6">Epitech Montpellier - Développeur Web: études de développement web en cours et c'est tres bien et tres cool</div>
+                    </div>
+                    <div class="flex p-3 gap-4">
+                        <div class="w-1/6">[2023 - Présent]</div>
+                        <div class="w-5/6">Epitech Montpellier - Développeur Web</div>
+                    </div>
+                    <div class="flex p-3 gap-4">
+                        <div class="w-1/6">[2021 - 2023]</div>
+                        <div class="w-5/6">DUT Informatique - IUT de Montpellier</div>
+                    </div>
+                    <div class="flex p-3 gap-4">
+                        <div class="w-1/6">[2018 - 2021]</div>
+                        <div class="w-5/6">Baccalauréat Scientifique - Lycée Joffre</div>
+                    </div>
                 </div>
             </div>
 
             <!-- bloc bas droite -->
             <div class="bg-[#2C2C32] rounded-xl h-1/2">
                 <h2 class="p-3 text-xl font-bold tracking-wide">EXPERIENCES</h2>
+                <div class="flex flex-col">
+                    <div class="flex p-3 gap-4">
+                        <div class="w-1/6">[2021-2023]</div>
+                        <div class="w-5/6">Epitech Montpellier - Développeur Web: études de développement web en cours et c'est tres bien et tres cool</div>
+                    </div>
+                    <div class="flex p-3 gap-4">
+                        <div class="w-1/6">[2023 - Présent]</div>
+                        <div class="w-5/6">Epitech Montpellier - Développeur Web</div>
+                    </div>
+                    <div class="flex p-3 gap-4">
+                        <div class="w-1/6">[2021 - 2023]</div>
+                        <div class="w-5/6">DUT Informatique - IUT de Montpellier</div>
+                    </div>
+                    <div class="flex p-3 gap-4">
+                        <div class="w-1/6">[2018 - 2021]</div>
+                        <div class="w-5/6">Baccalauréat Scientifique - Lycée Joffre</div>
+                    </div>
+                </div>
             </div>
         </div>
         </div>
