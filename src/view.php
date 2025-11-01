@@ -1,3 +1,13 @@
+<?php
+require_once '../config/database.php';
+
+require_once '../functions/user.php';
+
+$user_id = $_GET["user"] ?? 1;
+
+$user = get_user_by_id($pdo, $user_id);
+?>
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -12,8 +22,8 @@
         <nav class="flex items-center bg-[#2C2C32] rounded-full px-8 h-12 border border-[#525252]">
             <ul class="flex items-center gap-8">
                 <li class="hover:text-gray-400"><a href="index.php">Accueil</a></li>
-                <li class="hover:text-gray-400"><a href="view.php?user=">Mathis</a></li>
-                <li class="hover:text-gray-400"><a href="view.php?">Kilian</a></li>
+                <li class="hover:text-gray-400"><a href="view.php?user=1">Mathis</a></li>
+                <li class="hover:text-gray-400"><a href="view.php?user=2">Kilian</a></li>
                 <!--si t'aime bien on le met-->
                 <li class="hover:text-gray-400"><a href="edit.php"><i data-lucide="pen-line" class="w-4 h-5"></i></a></li>
             </ul>
@@ -37,7 +47,7 @@
             
             <!-- nomprenom -->
             <h1 class="text-3xl font-bold text-center mb-2">
-                Mathis MONNIN
+                <?php echo $user["firstname"] . " " . $user["lastname"] ?>
             </h1>
             
             <!-- desc -->
