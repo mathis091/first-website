@@ -47,7 +47,7 @@
             
             <hr class="border-[#525252] mb-6">
             
-            <!-- Informations de contact -->
+            <!-- infos de contact -->
             <div class="space-y-4">
                 
                 <!-- mail -->
