@@ -8,6 +8,12 @@ $user_id = $_GET["user"] ?? 1;
 
 $user = get_user_by_id($pdo, $user_id);
 $skills = get_user_skill($pdo, $user_id);
+
+function formate_date($date) {
+    if (!$date) return "Maintenant";
+    $d = new DateTime($date);
+    return $d->format('Y');
+}
 ?>
 
 <!DOCTYPE html>
