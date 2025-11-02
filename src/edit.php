@@ -1,3 +1,30 @@
+<?php
+require_once '../config/database.php';
+
+require_once '../functions/user.php';
+
+$user_id = $_GET["user_id"] ?? 1;
+
+if ($user_id === null || !is_numeric($user_id) || $user_id <= 0) {
+    http_response_code(400);
+    ?>
+    <h1>Bad Request</h1>
+    <?php
+    exit;
+}
+
+$user = get_user_by_id($pdo, $user_id);
+
+if (!$user) {
+    http_response_code(404);
+    ?>
+    <h1>Utilisateur introuvable</h1>
+    <?php
+    exit;
+}
+
+?>
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
