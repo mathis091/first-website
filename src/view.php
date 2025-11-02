@@ -11,7 +11,26 @@ $user_id = $_GET["user_id"] ?? 1;
 if ($user_id === null || !is_numeric($user_id) || $user_id <= 0) {
     http_response_code(400);
     ?>
-    <h1>Bad Request</h1>
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Erreur</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+    <body class="bg-[#1D1E23] text-white flex items-center justify-center min-h-screen">
+        <script src="https://unpkg.com/lucide@latest"></script>
+        <div class="text-center">
+            <div class="flex items-center justify-center gap-4 mb-4">
+                <i data-lucide="alert-circle" class="w-16 h-16 text-red-500 flex-shrink-0"></i>
+            </div>
+            <p class="text-2xl text-white mb-6">Mauvaise requête</p>
+            <a href="index.php" class="px-6 py-2 bg-white text-black rounded-lg font-semibold hover:bg-gray-200">Retour</a>
+        </div>
+        <script>lucide.createIcons();</script>
+    </body>
+    </html>
     <?php
     exit;
 }
@@ -21,7 +40,26 @@ $user = get_user_by_id($pdo, $user_id);
 if (!$user) {
     http_response_code(404);
     ?>
-    <h1>Utilisateur introuvable</h1>
+    <!DOCTYPE html>
+    <html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Erreur</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+    <body class="bg-[#1D1E23] text-white flex items-center justify-center min-h-screen">
+        <script src="https://unpkg.com/lucide@latest"></script>
+        <div class="text-center">
+            <div class="flex items-center justify-center gap-4 mb-4">
+                <i data-lucide="user-x" class="w-16 h-16 text-red-500 flex-shrink-0"></i>
+            </div>
+            <p class="text-2xl text-white mb-6">Utilisateur introuvable</p>
+            <a href="index.php" class="px-6 py-2 bg-white text-black rounded-lg font-semibold hover:bg-gray-200">Retour</a>
+        </div>
+        <script>lucide.createIcons();</script>
+    </body>
+    </html>
     <?php
     exit;
 }
