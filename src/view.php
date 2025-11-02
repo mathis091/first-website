@@ -6,7 +6,7 @@ require_once '../functions/skill.php';
 require_once '../functions/education.php';
 require_once '../functions/experience.php';
 
-$user_id = $_GET["user"] ?? 1;
+$user_id = $_GET["user_id"] ?? 1;
 
 $user = get_user_by_id($pdo, $user_id);
 $skills = get_user_skill($pdo, $user_id);
@@ -34,8 +34,8 @@ function formate_date($date) {
         <nav class="flex items-center bg-[#2C2C32] rounded-full px-8 h-12 border border-[#525252]">
             <ul class="flex items-center gap-8">
                 <li class="hover:text-gray-400"><a href="index.php">Accueil</a></li>
-                <li class="hover:text-gray-400"><a href="view.php?user=1">Mathis</a></li>
-                <li class="hover:text-gray-400"><a href="view.php?user=2">Kilian</a></li>
+                <li class="hover:text-gray-400"><a href="view.php?user_id=1">Mathis</a></li>
+                <li class="hover:text-gray-400"><a href="view.php?user_id=2">Kilian</a></li>
                 <!--si t'aime bien on le met-->
                 <li class="hover:text-gray-400"><a href="edit.php"><i data-lucide="pen-line" class="w-4 h-5"></i></a></li>
             </ul>
