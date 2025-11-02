@@ -8,7 +8,24 @@ require_once '../functions/experience.php';
 
 $user_id = $_GET["user_id"] ?? 1;
 
+if ($user_id === null || !is_numeric($user_id) || $user_id <= 0) {
+    http_response_code(400);
+    ?>
+    <h1>Bad Request</h1>
+    <?php
+    exit;
+}
+
 $user = get_user_by_id($pdo, $user_id);
+
+if (!$user) {
+    http_response_code(404);
+    ?>
+    <h1>Utilisateur introuvable</h1>
+    <?php
+    exit;
+}
+
 $skills = get_user_skill($pdo, $user_id);
 $educations = get_user_education($pdo, $user_id);
 $experiences = get_user_experience($pdo, $user_id);
