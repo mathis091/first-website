@@ -13,10 +13,10 @@
  */
 
 // Constantes de connexion (faciles à modifier)
-define('DB_HOST', 'localhost');
-define('DB_NAME', 'portfolio_db');
-define('DB_USER', 'portfolio_user');
-define('DB_PASS', 'portofolio');
+define('DB_HOST', getenv('DB_HOST') ?: 'localhost');
+define('DB_NAME', getenv('DB_NAME') ?: 'portfolio_db');
+define('DB_USER', getenv('DB_USER') ?: 'portfolio_user');
+define('DB_PASS', getenv('DB_PASSWORD') ?: 'portfolio_password');
 define('DB_CHARSET', 'utf8mb4');
 
 try {

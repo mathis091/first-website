@@ -1,0 +1,7 @@
+.git
+.gitignore
+.docker
+.vscode
+.claude
+*.log
+*.md
