@@ -12,7 +12,7 @@ SET FOREIGN_KEY_CHECKS = 1;
 
 INSERT INTO users (lastname, firstname, email, phone, picture) VALUES
 ('MONNIN', 'Mathis', 'mathis.monnin@epitech.eu', '06 12 34 56 78', 'https://i.pravatar.cc/300?img=12'),
-('PUCHE', 'Kilian', 'kilian.puche@epitech.eu', '06 98 76 54 32', 'https://i.pravatar.cc/300?img=15');
+('PUCHE', 'Kilian', 'kilian.puche@epitech.eu', '06 98 76 54 32', 'https://i.pravatar.cc/300?img=17');
 
 INSERT INTO experiences (user_id, name, description, startdate, enddate) VALUES
 (1, 'Stage Administrateur Systèmes', 'Stage au sein du service informatique dune entreprise de comptabilité ou jai pu découvrir le metier dadminintrateur systèmes', '2024-06-01', '2024-08-31'),
