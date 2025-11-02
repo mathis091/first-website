@@ -27,8 +27,8 @@ INSERT INTO skills (user_id, name, level) VALUES
 
 
 INSERT INTO experiences (user_id, name, description, startdate, enddate) VALUES
-(2, 'Stage à la Mairie de Montpellier – Service Réseaux et Télécommunications', 'Configuration Switch HP, Configuration borne Wifi Cisco, Maintenance', '2024-02-26', '2024-05-03'),
-(2, 'Stage à la Mairie de Montpellier – Service Réseaux et Télécommunications', 'Configuration Switch HP, Installation/Configuration Coeur de réseau, Configuration Fire-Wall PaloAlto', '2024-09-30', '2024-11-22'),
+(2, 'Stage à la Mairie de Montpellier - Service Réseaux et Télécommunications', 'Configuration Switch HP, Configuration borne Wifi Cisco, Maintenance', '2024-02-26', '2024-05-03'),
+(2, 'Stage à la Mairie de Montpellier - Service Réseaux et Télécommunications', 'Configuration Switch HP, Installation/Configuration Coeur de réseau, Configuration Fire-Wall PaloAlto', '2024-09-30', '2024-11-22'),
 (2, 'Projet Personnel - RoadSafe', 'Création dun projet de détection de somnolence au volant via un modèle de reconnaissance faciale', '2025-06-01', '2025-06-20');
 
 INSERT INTO educations (user_id, name, description, startdate, enddate) VALUES
