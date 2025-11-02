@@ -27,17 +27,16 @@ INSERT INTO skills (user_id, name, level) VALUES
 
 
 INSERT INTO experiences (user_id, name, description, startdate, enddate) VALUES
-(2, 'Développeur Junior - TechCorp', 'Développement de features pour une application SaaS B2B', '2024-03-01', '2024-08-31'),
-(2, 'Stage Développeur Backend', 'Refonte de l\'API REST d\'une plateforme de gestion', '2023-06-01', '2023-08-31'),
-(2, 'Projet Personnel - Todo App', 'Application de gestion de tâches avec authentification JWT', '2023-11-01', '2024-02-15');
+(2, 'Stage à la Mairie de Montpellier – Service Réseaux et Télécommunications', 'Configuration Switch HP, Configuration borne Wifi Cisco, Maintenance', '2024-02-26', '2024-05-03'),
+(2, 'Stage à la Mairie de Montpellier – Service Réseaux et Télécommunications', 'Configuration Switch HP, Installation/Configuration Coeur de réseau, Configuration Fire-Wall PaloAlto', '2024-09-30', '2024-11-22'),
+(2, 'Projet Personnel - RoadSafe', 'Création dun projet de détection de somnolence au volant via un modèle de reconnaissance faciale', '2025-06-01', '2025-06-20');
 
 INSERT INTO educations (user_id, name, description, startdate, enddate) VALUES
-(2, 'Epitech Montpellier', 'Programme Tech Foundation - Spécialisation Full-Stack', '2024-09-01', NULL),
-(2, 'DUT Informatique', 'IUT de Montpellier - Diplôme Universitaire de Technologie', '2022-09-01', '2024-06-30'),
-(2, 'Baccalauréat Général', 'Spécialité Mathématiques et Physique - Mention Très Bien', '2020-09-01', '2023-06-30');
+(2, 'Baccalauréat Professionnel', 'Baccalauréat Professionel Systèmes Numériques - Lycée Irène et Frédéric Joliot-Curie  - Mention bien', '2024-09-01', '2025-07-01'),
+(2, 'Epitech Montpellier', 'Bachelor Développement Web, actuellement étudiant', '2025-09-15', null);
 
 INSERT INTO skills (user_id, name, level) VALUES
-(2, 'HTML/CSS', 'expert'),
-(2, 'JavaScript', 'expert'),
-(2, 'PHP', 'proficient'),
-(2, 'SQL', 'proficient');
+(2, 'HTML/CSS', 'Intermédiaire'),
+(2, 'JavaScript', 'Débutant'),
+(2, 'PHP', 'Débutant'),
+(2, 'SQL', 'Intermédiaire');

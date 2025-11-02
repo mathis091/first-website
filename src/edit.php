@@ -41,8 +41,6 @@ if (!$user) {
                 <li class="hover:text-gray-400"><a href="index.php">Accueil</a></li>
                 <li class="hover:text-gray-400"><a href="view.php?user_id=1">Mathis</a></li>
                 <li class="hover:text-gray-400"><a href="view.php?user_id=2">Kilian</a></li>
-                <!--si t'aime bien on le met-->
-                <li class="hover:text-gray-400"><a href="edit.php"><i data-lucide="pen-line" class="w-4 h-5"></i></a></li>
             </ul>
         </nav>
     </header>
